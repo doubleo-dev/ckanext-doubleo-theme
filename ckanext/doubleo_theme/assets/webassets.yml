@@ -1,0 +1,5 @@
+main_css:
+  filter: cssrewrite
+  output: doubleo_theme/%(version)s_main.css
+  contents:
+    - main.css

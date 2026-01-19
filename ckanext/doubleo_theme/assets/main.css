@@ -1,0 +1,236 @@
+/* =====================================================
+   Root colour systems
+   ===================================================== */
+
+:root {
+  --do-primary: rgb(74, 74, 74);
+  --do-primary-rgb: 74, 74, 74;
+
+  --do-primary-hover: rgb(48, 48, 48);
+  --do-primary-hover-rgb: 48, 48, 48;
+
+  --do-dark-d01: rgb(61, 61, 61);
+  --do-dark-d01-rgb: 61, 61, 61;
+
+  --do-dark-d02: rgb(40, 40, 40);
+  --do-dark-d02-rgb: 40, 40, 40;
+
+  --do-dark-d03: rgb(32, 32, 32);
+  --do-dark-d03-rgb: 32, 32, 32;
+
+  --bs-primary: var(--do-primary);
+  --bs-primary-rgb: var(--do-primary-rgb);
+}
+
+a {
+  color: var(--do-primary);
+}
+
+a:hover,
+a:focus,
+a:active,
+a.active {
+  color: var(--do-primary-hover);
+}
+
+/* =====================================================
+   Primary colour mappings
+   ===================================================== */
+
+.btn-primary,
+.btn-primary:disabled,
+.btn-primary.disabled,
+.btn-outline-primary,
+.btn-outline-primary:hover,
+.btn-check:checked + .btn-outline-primary,
+.btn-check:active + .btn-outline-primary,
+.btn-outline-primary:active,
+.btn-outline-primary.active,
+.btn-outline-primary.dropdown-toggle.show,
+.btn-link,
+.dropdown-item.active,
+.dropdown-item:active,
+.dropdown-menu-dark .dropdown-item.active,
+.dropdown-menu-dark .dropdown-item:active,
+.nav-pills .nav-link.active,
+.nav-pills .page-header .nav-tabs li a.active,
+.page-header .nav-tabs li .nav-pills a.active,
+.nav-pills .show > .nav-link,
+.nav-pills .page-header .nav-tabs li .show > a,
+.page-header .nav-tabs li .nav-pills .show > a,
+.page-item.active .page-link,
+.list-group-item.active,
+.followee-container li:hover,
+.followee-container li.active,
+.form-check-input:checked,
+.form-check-input[type="checkbox"]:indeterminate,
+.progress-bar {
+  background-color: var(--do-primary);
+  border-color: var(--do-primary);
+}
+
+.form-range::-webkit-slider-thumb {
+  background-color: var(--do-primary);
+  border-color: var(--do-primary);
+}
+
+.form-range::-moz-range-thumb {
+  background-color: var(--do-primary);
+  border-color: var(--do-primary);
+}
+
+.btn-check:checked + .btn-primary,
+.btn-check:active + .btn-primary,
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active,
+.btn-primary.active,
+.show > .btn-primary.dropdown-toggle,
+.btn-link.active {
+  background-color: var(--do-primary-hover);
+  border-color: var(--do-primary-hover);
+}
+
+.nav-link,
+.page-header .nav-tabs li a,
+.btn-outline-primary:disabled,
+.btn-outline-primary.disabled,
+.btn-link,
+.page-link,
+.link-primary {
+  color: var(--do-dark-d02);
+}
+
+.btn-link:hover,
+.nav-link:hover,
+.nav-link:focus,
+.page-header .nav-tabs li a:hover,
+.page-header .nav-tabs li a:focus,
+.page-link:hover,
+.page-link:focus,
+.link-primary:hover,
+.link-primary:focus {
+  color: var(--do-dark-d03);
+}
+
+.border-primary {
+  border-color: var(--do-primary-hover) !important;
+}
+
+/* =====================================================
+   The "account masthead" bar across the top of the site
+   ===================================================== */
+
+.account-masthead {
+  background-color: var(--do-dark-d02);
+}
+
+.account-masthead .account ul li {
+  border-left: 1px solid var(--do-dark-d03);
+}
+
+.account-masthead .account ul li a:hover,
+.account-masthead .account .notifications a span.badge {
+  background-color: var(--do-dark-d03);
+}
+
+.account-masthead .account ul li a {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.account-masthead .account ul li a:hover {
+  color: rgba(255, 255, 255, 0.7);
+  background-color: black;
+}
+
+/* ========================================================================
+   The main masthead bar that contains the site logo, nav links, and search
+   ======================================================================== */
+
+.masthead {
+  background-color: var(--do-dark-d01);
+}
+
+/* The "navigation pills" in the masthead (the links to Datasets,
+   Organizations, etc) when the user's pointer hovers over them. */
+.masthead .main-navbar ul li:hover a {
+  background-color: var(--do-primary-hover);
+  color: white;
+}
+
+/* The "active" navigation pill (for example, when you're on the /dataset page
+   the "Datasets" link is active). */
+.masthead .main-navbar ul li:focus a,
+.masthead .main-navbar ul li.active a,
+.masthead .debug {
+  background-color: var(--do-primary-hover);
+}
+
+/* The "box shadow" effect that appears around the search box when it
+   has the keyboard cursor's focus. */
+.masthead input[type="text"]:focus {
+  -webkit-box-shadow: inset 0px 0px 2px 0px rgba(0, 0, 0, 0.7);
+  box-shadow: inset 0px 0px 2px 0px rgba(0, 0, 0, 0.7);
+}
+
+/* ===========================================
+   The content in the middle of the front page
+   =========================================== */
+
+/* Remove the "box shadow" effect around various boxes on the page. */
+.box {
+  box-shadow: none;
+}
+
+/* Remove the borders around the "Welcome to CKAN" and "Search Your Data"
+   boxes. */
+.hero .box {
+  border: none;
+}
+
+/* Change the colors of the "Search Your Data" box. */
+.homepage .module-search .module-content {
+  color: rgb(68, 68, 68);
+  background-color: white;
+}
+
+/* Change the background color of the "Popular Tags" box. */
+.homepage .module-search .tags {
+  background-color: rgb(61, 61, 61);
+}
+
+/* Remove some padding. This makes the bottom edges of the "Welcome to CKAN"
+   and "Search Your Data" boxes line up. */
+.module-content:last-child {
+  padding-bottom: 0px;
+}
+
+.homepage .module-search {
+  padding: 0px;
+}
+
+/* Add a border line between the top and bottom halves of the front page. */
+.homepage [role="main"] {
+  border-top: 1px solid rgb(204, 204, 204);
+}
+
+/* ====================================
+   The footer at the bottom of the site
+   ==================================== */
+
+.site-footer,
+body {
+  background-color: var(--do-dark-d02);
+}
+
+/* The text in the footer. */
+.site-footer,
+.site-footer label,
+.site-footer small {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* The link texts in the footer. */
+.site-footer a {
+  color: rgba(255, 255, 255, 0.6);
+}

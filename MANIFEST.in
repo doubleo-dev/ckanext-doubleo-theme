@@ -1,0 +1,6 @@
+include README.rst
+include LICENSE
+include requirements.txt
+recursive-include ckanext/doubleo_theme *.html *.json *.js *.less *.css *.mo *.yml
+recursive-include ckanext/doubleo_theme/migration *.ini *.py *.mako
+recursive-include ckanext/doubleo_theme/public *.*
